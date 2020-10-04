@@ -1,5 +1,5 @@
 
-## A Guided Tour Of EMITs Features
+## A Guided Tour of EMITs Features
 
 The EMIT (Environmental Monitoring IoT) development kit is an IoT development kit for the ESP32. The EMIT board contains everything you need to monitor and control your environment, making it the ideal starting point to learn new IoT skills and develop products such as an internet connected room thermostat, smart greenhouse controller or an IoT Weather Station.
 
