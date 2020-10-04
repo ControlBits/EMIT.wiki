@@ -1,8 +1,9 @@
-As part of the EMIT project, we have created several FREE resources to make IoT development easier.
+As part of the EMIT project, we have created several resources to help make IoT development a little easier.
 
-You are welcome to use these resources with EMIT or any other IoT project as well as share them with others.
+You are welcome to use these resources with EMIT or any other IoT project that you are working on, as well as share them with others.
 
-Enjoy!
+_We hope you find them useful!_
+
 
 # FREE MQTT Broker
 [MQTTHQ.com](https://mqtthq.com) is a load-balanced, multi-node, MQTT broker cluster created to provide a reliable broker for IoT developers.
