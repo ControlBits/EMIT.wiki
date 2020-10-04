@@ -58,7 +58,8 @@ The microSD card can is useful for storing temperature and humidity measurements
 To provide a means of feedback and control, EMIT also includes a 5 Amp, Single-Pole, Single-Throw (SPST) also known as a ‘Normally Open’ (NO) relay.
 
 **IMPORTANT SAFETY NOTE: 
-EMIT board has been designed for a maximum working voltage of 12 Volts. DO NOT directly connect any voltage higher than 12 volts to the relay or any part of the EMIT board.**
+
+EMIT has been designed for a maximum working voltage of 12 Volts. DO NOT directly connect any voltage higher than 12 volts to the relay or any part of the EMIT board.**
 
 The relay is driven by the ESP32s GPIO26 pin via a Field Effect Transistor (FET) to ensure sufficient operating current is available to the relay under all conditions.
 
