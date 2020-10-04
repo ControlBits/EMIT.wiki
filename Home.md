@@ -15,6 +15,6 @@ We have also listed some useful [Resources](https://github.com/ControlBits/EMIT/
 
 **Help us improve**
 
-This Wiki and the tutorials are still _work in progress_.
+This Wiki and the tutorials are still very much _"work in progress"_.
 
 If you think there is something missing or have a suggestion of how we can improve things please let us know!
