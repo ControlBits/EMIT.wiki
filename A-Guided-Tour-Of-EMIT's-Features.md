@@ -65,6 +65,15 @@ There is also an orange ‘Relay Status’ LED. Which is lit when the relay cont
 
 The relay contacts are made available on a 2-way screw terminal which ‘faces in’ to the centre of the PCB to allow easy connection when passing cables through the centre of the PCB. A pair of holes are provided to allow you to add a cable-tie for strain-relief.
 
+### Programmable LEDs
+To provide a means of visual status feedback for users, the EMIT board includes two, user programmable LEDs:
+
+-	a RED LED is connected to the ESP32s GPIO16 pin, and
+-	a GREEN LED is connected to the ESP32s GPIO17 pin
+
+These LEDs are ideal for confirming connection to Wi-Fi, receipt of communications or sensor read status.
+
+
 ### GPIO Expansion Connector
 To enable further expansion, the EMIT development board includes a GPIO Expansion Connector. This connector is ideal for interfacing to additional sensors such as a soil moisture probe or an ambient light sensor.
 
@@ -79,16 +88,10 @@ The GPIO Interface pins can be configured to provide any combination of:
 The full expansion connector layout is shown in the table below:
 ![EMIT expansion connector layout](https://controlbits.com/images/emit-expansion-port-pinout.jpg)
 
-### Programmable LEDs
-To provide a means of visual status feedback for users, the EMIT board includes two, user programmable LEDs:
-
--	a RED LED is connected to the ESP32s GPIO16 pin, and
--	a GREEN LED is connected to the ESP32s GPIO17 pin
-
-These LEDs are ideal for confirming connection to Wi-Fi, receipt of communications or sensor read status.
 
 ### Optional Enclosure
 The EMIT development board has been designed to fit a wall-mounted, vented enclosure (CamdenBoss Part No. CBRS01VWH). This enclosure is widely available from electrical component suppliers and one is included as part of the full EMIT development kit.
+
 
 ### Development Support
 The EMIT IoT development board is fully supported by step-by-step tutorials for programming EMIT with micropython.
