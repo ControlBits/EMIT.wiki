@@ -75,7 +75,7 @@ The GPIO Interface pins can be configured to provide any combination of:
 - 1x Serial UART
 
 The full expansion connector layout is shown in the table below:
-![EMIT expansion connector layout](../static/img/EMIT-expansion-port-pinout.png)
+![EMIT expansion connector layout](https://controlbits.com/images/emit-expansion-port-pinout.jpg)
 
 ### Programmable LEDs
 To provide a means of visual status feedback for users, the EMIT board includes two, user programmable LEDs:
