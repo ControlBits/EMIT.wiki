@@ -7,6 +7,7 @@ From here you should find links to everything you need to use the EMIT hardware 
 This will include a full set of step-by-step Tutorials which will cover everything from a guided tour of EMIT's features, setting up your IDE and flashing your ESP32 right through the development of fully functional firmware.
 
 
+
 **Help us improve**
 
 This Wiki and the tutorials are still _work in progress_.
