@@ -11,6 +11,8 @@ We suggest you start with the ["Guided Tour of EMIT's Features"](https://github.
 We have also listed some useful [Resources](https://github.com/ControlBits/EMIT/wiki/Resources) which we have created for the EMIT project.
 
 
+***
+
 **Help us improve**
 
 This Wiki and the tutorials are still _work in progress_.
