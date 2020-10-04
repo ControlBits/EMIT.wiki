@@ -4,13 +4,13 @@ You are welcome to use these resources with EMIT or any other IoT project as wel
 
 Enjoy!
 
-#FREE MQTT Broker
+# FREE MQTT Broker
 [MQTTHQ.com](https://mqtthq.com) is a load-balanced, multi-node, MQTT broker cluster created to provide a reliable broker for IoT developers.
 
 MQTTHQ.com supports both TCP and Websocket connections and is completely free to use for EMIT or any other IoT project you might be working on – check it out at: [https://MQTTHQ.com](https://mqtthq.com)
 
 
-#EMIT ‘LIVE’ Dashboard
+# EMIT ‘LIVE’ Dashboard
 
 EMIT Live is a fully featured, real-time Environmental Monitoring dashboard for the EMIT project.
 
