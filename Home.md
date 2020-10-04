@@ -1,4 +1,4 @@
-**Hello ... Welcome to the EMIT wiki!**
+# Hello ... Welcome to the EMIT wiki!
 
 This is the main Wiki page for the EMIT (Environment Monitoring Internet of Things) Development Kit project.
 
@@ -8,7 +8,7 @@ This will include a full set of step-by-step Tutorials which will cover everythi
 
 
 
-**Help us improve**
+# Help us improve
 
 This Wiki and the tutorials are still _work in progress_.
 
