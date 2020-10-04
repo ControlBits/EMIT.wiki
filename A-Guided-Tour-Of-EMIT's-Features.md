@@ -9,7 +9,7 @@ In this first ‘Getting Started’ tutorial we’ll start by exploring EMIT’s
 
 The picture below, shows the different features of your EMIT board, we’ll walk through them here, one-by-one.
 
-![EMIT board features labeled](https://camo.githubusercontent.com/c71a380d79ab5d69b6e450cd809cef020b9ed23a/68747470733a2f2f636f6e74726f6c626974732e636f6d2f696d616765732f454d49542d76315f322d626f6172642d4553502d6d53442d6c6162656c65642d736d616c6c2e6a7067)
+![EMIT board features labeled](https://controlbits.com/images/EMIT-v1_2-board-ESP-mSD-labeled-small.jpg)
 
 ### 30-pin ESP32 DevKit1 Socket
 The processing power of the EMIT development board, is provided by a low-cost, 30-Pin ESP32 DevKit1 that includes the popular Espressif ESP32 wireless IoT module with integrated dual-mode Wi-Fi and Bluetooth antenna. The ESP32 DevKit1 is not included with the board but is commonly available separately or as part of the full EMIT development kit.
