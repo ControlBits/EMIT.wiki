@@ -19,4 +19,4 @@ All of the code examples are available here on our GitHub repository.
 6. Adding a web server
 7. Exploring EMIT's expansion connector
 
-This guide is under active development now ... to receive notification of additions and updates to this guide please [subscribe for updates](https://controlbits.com/#subscribe)
+**This guide is under active development now ... to receive notification of additions and updates to this guide please [subscribe for updates](https://controlbits.com/#subscribe)**
