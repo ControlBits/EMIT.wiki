@@ -1,10 +1,20 @@
-Table of contents:
+Welcome to the **EMIT Firmware Development Guide**
 
+The aim of this guide is to provide a tutorial style, step-by-step guide to developing firmware for EMIT.
+
+The plan is to get you up and running quickly. Once you've completed parts 1, 2 & 3, you'll have a fully functional Environmental IoT sensor that transmits Temperature and Humidity data using the MQTT protocol.
+
+Parts 4 to 7 are written as individual 'bolt-on' tutorials to help you add additional functionality such as logging data to the micro SD card, or using EMITs on-board relay to switch ON/OFF a local heater, fan or perhaps trigger an audible alarm.
+
+EMIT supports both micropython and C++. Initially this guide covers a micropython implementation but will shortly be upgraded to cover a C++ implementation using the Arduino IDE.
+
+All of the code examples are available here on our GitHub repository.
+
+Table of contents:
 1. Setting up your IDE
 2. Measuring Temperature & Humidity
-3. Logging data to the microSD card
+3. Transmitting data over MQTT
 4. Using the relay for control
-5. Transmitting data over MQTT
-6. Building a simple MQTT client
-7. Adding a web server
-8. Exploring EMIT's expansion connector
+5. Logging data to the microSD card
+6. Adding a web server
+7. Exploring EMIT's expansion connector
