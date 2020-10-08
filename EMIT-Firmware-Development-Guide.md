@@ -10,7 +10,7 @@ EMIT supports both micropython and C++. Initially this guide covers a micropytho
 
 All of the code examples are available here on our GitHub repository.
 
-Table of contents:
+**Table of contents:**
 1. Setting up your IDE
 2. Measuring Temperature & Humidity
 3. Transmitting data over MQTT
