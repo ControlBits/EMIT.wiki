@@ -1,5 +1,3 @@
-# Getting EMIT ready for firmware development
-
 The processing power of the EMIT development board, is provided by a low-cost, 30-Pin ESP32 DEVKITv1 module that includes the popular Espressif ESP32-WROOM-32 wireless IoT module with integrated dual-mode Wi-Fi and Bluetooth antenna.
 
 Firmware for the ESP32 can be developed in MicroPython or C++. This guide is focused on developing firmware for EMIT using ***MicroPython***.
