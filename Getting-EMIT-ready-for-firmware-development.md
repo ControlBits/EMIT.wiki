@@ -65,12 +65,13 @@ To start the MicroPython upload to the ESP32, carry out the following sequence:
 
 A new 'Installing firmware' dialog box should appear. This dialog will let you know the progress of the installtion process; starting with erasing the flash, installing the firmware and resetting the device.
 
+Eventually, the Installing firmware dialog box will confirm that installation has been completed ... Success!!! 
 
 ![Thonny install complete](https://controlbits.com/images/thonny-install-done.png)
 
 
 
-Eventually, the Installing firmware dialog box will confirm that installation has been completed ... Success!!! 
+
 
 Click 'OK' to close the dialog, then click 'Close' on the Install ESP32 with esptool dialog. Finally, close the Thony Options by clicking 'OK'. 
 
