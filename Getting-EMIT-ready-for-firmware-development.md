@@ -97,7 +97,7 @@ When the ESP32 boots up and executes MicroPython, it runs through a sequence of 
  
 
 
-Test code:
+Here's some test code to get us started:
 
 ***boot.py***
 
