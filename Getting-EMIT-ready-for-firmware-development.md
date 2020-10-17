@@ -144,7 +144,7 @@ Enter the file name, in this case 'boot.py' and click OK. A 'Saving' dialog box 
 
 **HINT: sometimes your ESP32 might not be ready to receive your code and the progress box just sits there ... if that is the case, simply reboot the ESP32-DEVKITv1 module by pressing the tiny 'EN' button next to the USB connector.**
 
-OK, that's ***boot.py*** uploaded, now repeat exactly the same steps for ***main.py*** ... so create a new file by clicking the 'new file' button (white page icon in the top, left-hand corner) and copy and past the main.py code below. 
+OK, that's ***boot.py*** uploaded, now repeat exactly the same steps for ***main.py*** ... 
 
 ***main.py***
 
@@ -163,7 +163,7 @@ while True:
   print("LED OFF")
 ````
 
-Here's the process again for ***main.py*** ...
+Create a new file by clicking the 'new file' button (white page icon in the top, left-hand corner) and copy and past the main.py code (from above) into the new file window. 
 
 ![EMIT example 1 main.py unsaved](https://controlbits.com/images/tutorials/main-unsaved.png)
 
