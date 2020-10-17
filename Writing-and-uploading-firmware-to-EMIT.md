@@ -29,9 +29,38 @@ The last thing to share before we get started, is the official MicroPython docum
 
 ## Writing our first code for EMIT
 
-So, finally we're ready to write some (very simple) test code to check that our IDE and EMIT is all set up and ready to go. In this first example, we're simply going to make the Red LED on EMIT flash and print the code "LED ON" and "LED OFF" to the shell in the Thonny IDE.
+So, finally we're ready to write some (very simple) test code to check that our IDE and EMIT is all set up and ready to go. 
 
-***boot.py***
+In this first example, we're simply going to make the Red LED on EMIT flash and print the code "LED ON" and "LED OFF" to the shell in the Thonny IDE. Let's start with importing the modules we'll use and setting up EMIT's Red LED pin:
+
+As we said above, we'll do all set up in the ***boot.py*** file.
+
+First, we need to import the modules we're going to use, in this case we need two modules:
+- **machine** is required to set up the GPIO (General Purpose Input/Output) pins of the ESP32, and
+- **time** which includes several time and timer related functions - we'll use this later to determine the 'ON' and 'OFF' time of the flashing LED
+
+Both modules can be imported with a single line of code:  
+
+````python
+import machine, time
+````
+
+Next we need to configure the ESP32's GPIO pin that is connected to the Red LED - in this case it's GPIO 16.
+
+MicroPython lets us assign our own variable names to hardware which really helps to make our code easier to understand. It this case, we'll create a variable called "RedLED" and use the 'machine' module we imported above to assign it to GPIO 16 and set the direction of the pin as an Output.
+
+````python
+RedLED = machine.Pin(16, machine.Pin.OUT)
+````
+
+Finally, we set the default value of the RedLED pin to 0 (OFF) - changing this to 1 would turn the LED ON.
+
+````python
+RedLED.value(0)
+````
+
+
+Our complete ***boot.py*** setup code (with some comments added) should look like this:
 
 ````python
 # general board setup
@@ -41,6 +70,9 @@ import machine, time
 RedLED = machine.Pin(16, machine.Pin.OUT)
 RedLED.value(0)
 ````
+
+**Hint: To make our code easier to read, we'll include lots of comments. In Python & MicroPython, a comment is identified by a leading '#' symbol. Anything after the first # will be ignored by the MicroPython interpreter.**
+
 
 ***main.py***
 
