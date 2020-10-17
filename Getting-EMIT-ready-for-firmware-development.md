@@ -1,4 +1,4 @@
-The processing power of the EMIT development board, is provided by a low-cost, 30-Pin ESP32 DEVKITv1 module that includes the popular Espressif ESP32-WROOM-32 wireless IoT module with integrated dual-mode Wi-Fi and Bluetooth antenna.
+The processing power of the EMIT IoT development board, is provided by a low-cost, 30-Pin ESP32 DEVKITv1 module that includes the popular Espressif ESP32-WROOM-32 wireless IoT module with integrated dual-mode Wi-Fi and Bluetooth antenna.
 
 Firmware for the ESP32 can be developed in MicroPython or C++. This guide is focused on developing firmware for EMIT using ***MicroPython***.
 
@@ -30,16 +30,16 @@ There are multiple versions of MicroPython available, for this guide, we recomme
 
 ## Step 3: Flash MicroPython onto EMIT's ESP32
 
-OK, now you've downloaded MicroPython, lets flash it onto EMIT's ESP32. Thanksfully, Thonny makes this easy!
+OK, now you've downloaded MicroPython, let's flash it onto EMIT's ESP32. Thankfully, Thonny makes this easy!
 
-Carefully plug the ESP32-DEVKITv1 module into the EMIT PCB, ensuring that all of the DEVKITV1 modules pins align to the socket strips in EMIT. The USB connector should be at the bottom edge of the EMIT board as shown below:
+Carefully plug the ESP32-DEVKITv1 module into the EMIT PCB, ensuring that all of the DEVKITv1 modules pins align to the socket strips in EMIT. The USB connector should be at the bottom edge of the EMIT board as shown below:
 
 ![ESP32-DEVKITV1-EMIT](https://controlbits.com/images/emit-v1_2-cropped-small.png)
 
 
-All you need to do is connect a USB cable between the ESP32-DEVKITv1 module and your PC/Laptop.
+Connect a USB cable between the ESP32-DEVKITv1 module and your PC/Laptop.
 
-Open the Thonny IDE and select 'Tools' -> 'Options' for the main menu. This will display the options dialog box:
+Open the Thonny IDE and select 'Tools' -> 'Options' from the main menu. This will display the options dialog box:
 
 
 ![Thonny options dialogue](https://controlbits.com/images/thonny-options.png)
@@ -47,7 +47,7 @@ Open the Thonny IDE and select 'Tools' -> 'Options' for the main menu. This will
 
 In the options dialog, select the 'MicroPython (ESP32)' ***interpreter*** in the first drop-down.
 
-Then select the ***Port*** that is connected to your ESP32-DEVKITV1 module's USB connector from the second drop-down. **Note: The DEVKITV1 has an onboard CP2102 USB to UART converter which should make it easier to identify the correct port from the drop-down.**
+Then select the ***Port*** that is connected to your ESP32-DEVKITv1 module's USB connector from the second drop-down. **Note: The DEVKITV1 has an onboard CP2102 USB to UART converter which should make it easier to identify the correct port from the drop-down.**
 
 Finally, click the 'Open the dialog for installing .... ' button, to show the next dialog box.
 
