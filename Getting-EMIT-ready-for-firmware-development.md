@@ -49,7 +49,7 @@ In the options dialog, select the 'MicroPython (ESP32)' in the first ***interpre
 
 Then select the ***Port*** that is connected to your ESP32-DEVKITv1 module's USB connector from the second drop-down. **Note: The DEVKITv1 has an onboard CP2102 USB to UART converter which should make it easier to identify the correct port from the drop-down.**
 
-Finally, click the large 'Open the dialog for installing .... ' button, to show the next dialog box.
+Finally, click the large 'Open the dialog for installing and upgrading MicroPython on your device' button, to show the next dialog box.
 
 
 ![Thonny options dialog](https://controlbits.com/images/thonny-install-firmware-dialog.png)
@@ -59,7 +59,7 @@ Ensure that the correct ***Port*** is shown in the first drop-down. Then, click 
 Make sure the 'Erase flash before installing' checkbox has been checked.
 
 To start the MicroPython upload to the ESP32, carry out the following sequence:
-1) Press and **HOLD** the BOOT button on the ESP32-DEVKITV1 module 
+1) Press and **HOLD** the BOOT button on the ESP32-DEVKITv1 module 
 2) Click the Install button on the Thonny Install dialog box
 3) Release the BOOT button
 
@@ -79,7 +79,7 @@ Then click the STOP button on Thonny to STOP and RESTART Thonny's backend. If ev
 
 ![Thonny install success message](https://controlbits.com/images/thonny-install-success.png)
 
-This brief message confirms the version of MicroPython that is now running on EMIT's ESP32.
+This message confirms the version of MicroPython that is now running on EMIT's ESP32.
 
 
 ## Step 4: Let's check everything is working
@@ -93,7 +93,21 @@ When the ESP32 boots up and executes MicroPython, it runs through a sequence of 
 - First, the ESP32 runs a file called 'boot.py'
 - Then, it runs a second file called 'main.py'
 
- 
+To help us structure our code efficiently, we'll use ***boot.py*** to:
+- import the modules and packages we need
+- set up variables and constants
+- configure the hardware, and
+- hold any hardware specific functions
+
+This will then leave ***main.py*** for our main code base. Structuring our code in this way means the once EMIT has been set up correctly, you only need to work in the ***main.py*** file. In fact, if you prefer, you can download the example ***boot.py*** files from our GitHub repository leaving you free to jump into your main code development.
+
+For the sake of this firmware development guide, we'll cover the development of the code needed in both files.
+
+The last thing to share before we get started, is the official MicroPython document library, this will be an invaluable reference as you develop EMIT's firmware:
+- General MicroPython information can be found at: https://docs.micropython.org/en/latest/index.html(https://docs.micropython.org/en/latest/index.html)
+- ESP32 Specific information can be found at: https://docs.micropython.org/en/latest/esp32/quickref.html(https://docs.micropython.org/en/latest/esp32/quickref.html)
+
+OK, lets get started!
 
 
 Here's some test code to get us started:
