@@ -126,9 +126,20 @@ RedLED = machine.Pin(16, machine.Pin.OUT)
 RedLED.value(0)
 ````
 
+You shoul have something like this:
+
 ![EMIT example 1 boot.py unsaved](https://controlbits.com/images/tutorials/boot-unsaved.png)
 
+Click the save button (diskette icon) and you should be asked where you would like to save the 
 
+![EMIT example 1 boot.py where to save](https://controlbits.com/images/tutorials/boot-where-to-save.png)
+
+Select "MicroPython Device" and a new 
+
+![EMIT example 1 boot.py enter file name](https://controlbits.com/images/tutorials/boot-file-name.png)
+
+and the code should see a 'Saving' progress box.
+**HINT: sometimes your ESP32 might not be ready to receive your code and the progress box just sits there ... if that is the case, simply reboot the ESP32-DEVKITv1 module by pressing the tiny 'EN' button next to the USB connector."
 
 ***main.py***
 
