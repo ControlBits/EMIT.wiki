@@ -45,11 +45,11 @@ Open the Thonny IDE and select 'Tools' -> 'Options' from the main menu. This wil
 ![Thonny options dialogue](https://controlbits.com/images/thonny-options.png)
 
 
-In the options dialog, select the 'MicroPython (ESP32)' ***interpreter*** in the first drop-down.
+In the options dialog, select the 'MicroPython (ESP32)' in the first ***interpreter*** drop-down.
 
-Then select the ***Port*** that is connected to your ESP32-DEVKITv1 module's USB connector from the second drop-down. **Note: The DEVKITV1 has an onboard CP2102 USB to UART converter which should make it easier to identify the correct port from the drop-down.**
+Then select the ***Port*** that is connected to your ESP32-DEVKITv1 module's USB connector from the second drop-down. **Note: The DEVKITv1 has an onboard CP2102 USB to UART converter which should make it easier to identify the correct port from the drop-down.**
 
-Finally, click the 'Open the dialog for installing .... ' button, to show the next dialog box.
+Finally, click the large 'Open the dialog for installing .... ' button, to show the next dialog box.
 
 
 ![Thonny options dialog](https://controlbits.com/images/thonny-install-firmware-dialog.png)
