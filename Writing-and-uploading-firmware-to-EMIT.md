@@ -2,10 +2,10 @@
 
 OK, so we are just about ready to start programming EMIT but before we write and upload our first code, it's worth having a brief discussion about structuring our MicroPython code.
 
-When the ESP32 starts up from a reset or power cycle, it executes our MicroPython code in a very structured way:
+When the ESP32 starts up for the first time, or after a reset/power-cycle, it executes our MicroPython code in a very structured way:
 
-- First, the ESP32 runs a file called 'boot.py'
-- Then, it runs a second file called 'main.py'
+- First, the ESP32 runs a file called **'boot.py'**
+- Then, it runs a second file called **'main.py'**
 
 To help us structure our code efficiently, we'll use ***boot.py*** to:
 - import the modules and packages we need
