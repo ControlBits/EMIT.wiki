@@ -202,4 +202,4 @@ All being well .. the Red LED on your EMIT development board should now be flash
  
 ![EMIT example 1 running](https://controlbits.com/images/tutorials/example1-working.png)
 
-**Congratulations!** you're now ready to move on to: [Measuring Temperature & Humidity]
+**Congratulations!** you're now ready to move on to: [Measuring Temperature & Humidity]()
