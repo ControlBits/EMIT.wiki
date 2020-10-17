@@ -183,4 +183,8 @@ To do this, we need to reboot our ESP32 so that is will run through boot.py and 
 
 Alternatively, if you prefer, you can do a soft-reboot through the IDE by ...
 
-![EMIT example 1 main.py enter file name](https://controlbits.com/images/tutorials/main-file-name.png)
+![EMIT Thonny soft reboot](https://controlbits.com/images/tutorials/thonny-soft-reboot.png)
+
+The Red LED on your EMIT development board should now be flashing and the words "LED ON" and "LED OFF" appearing in the shell window as shown below ... congratulations you're now ready to develop firmware for EMIT!
+ 
+![EMIT example 1 running](https://controlbits.com/images/tutorials/example1-working.png)
