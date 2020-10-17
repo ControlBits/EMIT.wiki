@@ -1,8 +1,8 @@
-## A brief word about structuring our MicroPython code
+## Structuring our MicroPython code
 
 OK, so we are just about ready to start programming EMIT but before we write and upload our first code, it's worth having a brief discussion about structuring our MicroPython code.
 
-When the ESP32 boots up and executes MicroPython, it runs through a sequence of two files:
+When the ESP32 starts up from a reset or power cycle, it executes our MicroPython code in a very structured way:
 
 - First, the ESP32 runs a file called 'boot.py'
 - Then, it runs a second file called 'main.py'
@@ -13,9 +13,13 @@ To help us structure our code efficiently, we'll use ***boot.py*** to:
 - configure the hardware, and
 - hold any hardware specific functions
 
-This will then leave ***main.py*** for our main code base. Structuring our code in this way means the once EMIT has been set up correctly, you only need to work in the ***main.py*** file. In fact, if you prefer, you can download the example ***boot.py*** files from our GitHub repository leaving you free to jump into your main code development.
+This will then leave ***main.py*** for our main application code. 
+
+Structuring our code in this way means the once EMIT has been set up correctly, you only need to work with the ***main.py*** file. In fact, if you prefer, you can download the example ***boot.py*** files from our GitHub repository leaving you free to jump into your main code development.
 
 For the sake of this firmware development guide, we'll cover the development of the code needed in both files.
+
+## Useful MicroPython resources
 
 The last thing to share before we get started, is the official MicroPython document library, this will be an invaluable reference as you develop EMIT's firmware:
 - General MicroPython information can be found at: [https://docs.micropython.org/en/latest/index.html](https://docs.micropython.org/en/latest/index.html)
