@@ -1,6 +1,4 @@
-## Writing and uploading firmware to EMIT
-
-### A brief word about structuring our MicroPython code
+## A brief word about structuring our MicroPython code
 
 OK, so we are just about ready to start programming EMIT but before we write and upload our first code, it's worth having a brief discussion about structuring our MicroPython code.
 
@@ -25,9 +23,42 @@ The last thing to share before we get started, is the official MicroPython docum
 
 ***OK, let's get started!***
 
-### Writing our first code
+## Writing our first code for EMIT
 
-So, finally we going to write some (very simple) test code to check that our IDE and EMIT is all set up and ready to go. In this first example, we're simply going to make the Red LED on EMIT flash and print the code "LED ON" and "LED OFF" to the shell in the Thonny IDE.
+So, finally we're ready to write some (very simple) test code to check that our IDE and EMIT is all set up and ready to go. In this first example, we're simply going to make the Red LED on EMIT flash and print the code "LED ON" and "LED OFF" to the shell in the Thonny IDE.
+
+***boot.py***
+
+````python
+# general board setup
+import machine, time
+
+# configure GPIO pins
+RedLED = machine.Pin(16, machine.Pin.OUT)
+RedLED.value(0)
+````
+
+***main.py***
+
+````python
+# this is the main program loop
+while True:
+
+  time.sleep(1)     # wait 1 seconds 
+    
+  RedLED.value(1)   # turn RedLED ON
+  print("LED ON")
+  
+  time.sleep(1)     # wait 1 seconds
+  
+  RedLED.value(0)   # turn RedLED OFF
+  print("LED OFF")
+````
+
+
+
+
+## Uploading our first code to EMIT
 
 OK, so in Thonny, in the main editing window, currently called "untitled" copy and paste the ***boot.py*** code from below. We'll walk through and explain each line of code shortly, but for now let's just focus on getting that LED flashing! 
 
