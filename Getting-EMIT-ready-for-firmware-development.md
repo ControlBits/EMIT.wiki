@@ -130,16 +130,21 @@ You shoul have something like this:
 
 ![EMIT example 1 boot.py unsaved](https://controlbits.com/images/tutorials/boot-unsaved.png)
 
-Click the save button (diskette icon) and you should be asked where you would like to save the 
+Click the save button (the diskette icon) and you should be asked where you would like to save your code. 
 
 ![EMIT example 1 boot.py where to save](https://controlbits.com/images/tutorials/boot-where-to-save.png)
 
-Select "MicroPython Device" and a new 
+Click the "MicroPython Device" button and a new "Save to MicroPython device" dialog box will open.
 
 ![EMIT example 1 boot.py enter file name](https://controlbits.com/images/tutorials/boot-file-name.png)
 
-and the code should see a 'Saving' progress box.
+Enter the file name, in this case 'boot.py' and click OK. A 'Saving' dialog box should briefly appear.
+
+![EMIT example 1 boot.py saving dialog](https://controlbits.com/images/tutorials/boot-saving.png)
+
 **HINT: sometimes your ESP32 might not be ready to receive your code and the progress box just sits there ... if that is the case, simply reboot the ESP32-DEVKITv1 module by pressing the tiny 'EN' button next to the USB connector."
+
+OK, that's ***boot.py*** uploaded, now repeat exactly the same steps for ***main.py*** ...
 
 ***main.py***
 
