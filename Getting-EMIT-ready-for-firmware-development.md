@@ -104,11 +104,12 @@ This will then leave ***main.py*** for our main code base. Structuring our code 
 For the sake of this firmware development guide, we'll cover the development of the code needed in both files.
 
 The last thing to share before we get started, is the official MicroPython document library, this will be an invaluable reference as you develop EMIT's firmware:
-- General MicroPython information can be found at: https://docs.micropython.org/en/latest/index.html(https://docs.micropython.org/en/latest/index.html)
-- ESP32 Specific information can be found at: https://docs.micropython.org/en/latest/esp32/quickref.html(https://docs.micropython.org/en/latest/esp32/quickref.html)
+- General MicroPython information can be found at: [https://docs.micropython.org/en/latest/index.html](https://docs.micropython.org/en/latest/index.html)
+- ESP32 Specific information can be found at: [https://docs.micropython.org/en/latest/esp32/quickref.html](https://docs.micropython.org/en/latest/esp32/quickref.html)
 
-OK, lets get started!
+***OK, let's get started!***
 
+### Writing our first code ...
 
 Here's some test code to get us started:
 
