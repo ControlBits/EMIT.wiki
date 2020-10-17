@@ -76,12 +76,14 @@ RedLED.value(0)
 
 OK, let's move onto our main application code, which will be held in ***main.py***.
 
-We want our LED to flash ON and OFF continuously we'll place all of our main application code within a 'while' loop using the line:  
+As we want our LED to flash ON and OFF continuously, we'll place all of our main application code within a 'while' loop using the line:  
 ````python
 while True:
 ````
 
-Next we want to wait for 1 second (using the time.sleep function which was imported with the time module) before turning the Red LED ON. At the same time, we also want to send the message "LED ON" to the Shell window, so that we can see that the code is running correctly. This achieved with the following 3 lines of code:
+Next we want to wait for 1 second (using the time.sleep function which was imported with the time module) before turning the Red LED ON by assigning the value of '1' to the RedLED variable. 
+
+At the same time, we also want to send the message "LED ON" to the Shell window, so that we can see that the code is running correctly. This is achieved with the following 3 lines of code:
 
 ````python
   time.sleep(1)     # wait 1 second 
@@ -90,7 +92,7 @@ Next we want to wait for 1 second (using the time.sleep function which was impor
   print("LED ON")
 ````
 
-Finally we want to wait for another 1 second, and then turn the Red LED OFF. Again sending the message "LED OFF" to the Shell window:
+Finally we want to wait for another 1 second, and then turn the Red LED OFF (by assigning the value of '0' to the RedLED variable); again sending a message "LED OFF" to the Shell window:
 
 ````python
   time.sleep(1)     # wait 1 second
@@ -100,7 +102,7 @@ Finally we want to wait for another 1 second, and then turn the Red LED OFF. Aga
 ````
 
 
-Our complete ***main.py*** setup code (with comments added) should look like this:
+Our complete ***main.py*** application code (with comments added) should look like this:
 
 ````python
 # this is the main program loop
