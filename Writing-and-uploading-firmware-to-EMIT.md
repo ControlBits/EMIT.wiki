@@ -74,10 +74,30 @@ RedLED.value(0)
 **Hint: To make our code easier to read, we'll include lots of comments. In Python & MicroPython, a comment is identified by a leading '#' symbol. Anything after the first # will be ignored by the MicroPython interpreter.**
 
 
-OK, 
+OK, let's move onto our main application code, which will be held in ***main.py***.
 
+We want our LED to flash ON and OFF continuously we'll place all of our main application code within a 'while' loop using the line:  
+````python
+while True:
+````
 
+Next we want to wait for 1 second (using the time.sleep function which was imported with the time module) before turning the Red LED ON. At the same time, we also want to send the message "LED ON" to the Shell window, so that we can see that the code is running correctly. This achieved with the following 3 lines of code:
 
+````python
+  time.sleep(1)     # wait 1 second 
+    
+  RedLED.value(1)   # turn RedLED ON
+  print("LED ON")
+````
+
+Finally we want to wait for another 1 second, and then turn the Red LED OFF. Again sending the message "LED OFF" to the Shell window:
+
+````python
+  time.sleep(1)     # wait 1 second
+  
+  RedLED.value(0)   # turn RedLED OFF
+  print("LED OFF")
+````
 
 
 Our complete ***main.py*** setup code (with comments added) should look like this:
@@ -86,23 +106,23 @@ Our complete ***main.py*** setup code (with comments added) should look like thi
 # this is the main program loop
 while True:
 
-  time.sleep(1)     # wait 1 seconds 
+  time.sleep(1)     # wait 1 second 
     
   RedLED.value(1)   # turn RedLED ON
   print("LED ON")
   
-  time.sleep(1)     # wait 1 seconds
+  time.sleep(1)     # wait 1 second
   
   RedLED.value(0)   # turn RedLED OFF
   print("LED OFF")
 ````
 
+**IMPORTANT NOTE: don't forget that the code we want to run within the 'while TRUE:' loop must be indented correctly. The Thonny IDE helps by automatically adding an indent to the first line after the while loop statement. Please check that all subsequent lines in the loop have the same level of indentation - if your code doesn't work first time, this is the first thing to check!**
 
+OK, so now we're ready to upload the code we've just written to EMIT using the Thonny IDE and get that LED flashing! 
 
 
 ## Uploading our first code to EMIT
-
-OK, so now we're ready to upload the code we've just written to EMIT using the Thonny IDE and get that LED flashing! 
 
 Open Thonny and in the main editing window, called "untitled" by default, copy and paste the ***boot.py*** code from below. 
 
@@ -143,12 +163,12 @@ OK, that's ***boot.py*** uploaded, now repeat exactly the same steps for ***main
 # this is the main program loop
 while True:
 
-  time.sleep(1)     # wait 1 seconds 
+  time.sleep(1)     # wait 1 second 
     
   RedLED.value(1)   # turn RedLED ON
   print("LED ON")
   
-  time.sleep(1)     # wait 1 seconds
+  time.sleep(1)     # wait 1 second
   
   RedLED.value(0)   # turn RedLED OFF
   print("LED OFF")
