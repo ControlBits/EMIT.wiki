@@ -75,10 +75,10 @@ Eventually, the Installing firmware dialog box will confirm that installation ha
 
 Click 'OK' to close the dialog, then click 'Close' on the Install ESP32 with esptool dialog. Finally, close the Thony Options by clicking 'OK'. 
 
-Then click the STOP button on Thonny to STOP and RESTART Thonny's backend. If everything worked successfull, the ESP32 module should respond with a brief message in the Shell window:
+Then click the STOP button on Thonny to STOP and RESTART Thonny's backend. If everything worked successfully, the ESP32 module should respond with a brief message in the Shell window:
 
 ![Thonny install success message](https://controlbits.com/images/thonny-install-success.png)
 
 This message confirms the version of MicroPython that is now running on EMIT's ESP32.
 
-Congratulations! you're now ready to move on to: Writing and uploading firmware to EMIT (https://github.com/ControlBits/EMIT/wiki/Writing-and-uploading-firmware-to-EMIT)
+Congratulations! you're now ready to move on to: [Writing and uploading firmware to EMIT](https://github.com/ControlBits/EMIT/wiki/Writing-and-uploading-firmware-to-EMIT)
