@@ -109,9 +109,11 @@ The last thing to share before we get started, is the official MicroPython docum
 
 ***OK, let's get started!***
 
-### Writing our first code ...
+### Writing our first code
 
-Here's some test code to get us started:
+So, finally we going to write some (very simple) test code to check that our IDE and EMIT is all set up and ready to go. In this first example, we're simply going to make the Red LED on EMIT flash and print the code "LED ON" and "LED OFF" to the shell in the Thonny IDE.
+
+OK, so in Thonny, in the main editing window, currently called "<untitled>" copy and paste the ***boot.py*** code from below. We'll walk through and explain each line of code shortly, but for now let's just focus on getting that LED flashing! 
 
 ***boot.py***
 
@@ -123,6 +125,9 @@ import machine, time
 RedLED = machine.Pin(16, machine.Pin.OUT)
 RedLED.value(0)
 ````
+
+![EMIT example 1 boot.py unsaved](https://controlbits.com/images/tutorials/boot-unsaved.png)
+
 
 
 ***main.py***
