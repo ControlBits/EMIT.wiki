@@ -84,7 +84,7 @@ This message confirms the version of MicroPython that is now running on EMIT's E
 
 ## Step 4: Let's check everything is working
 
-**A brief word about structuring our MicroPython code:**
+### A brief word about structuring our MicroPython code
 
 OK, so we are just about ready to start programming EMIT but before we write and upload our first code, it's worth having a brief discussion about structuring our MicroPython code.
 
