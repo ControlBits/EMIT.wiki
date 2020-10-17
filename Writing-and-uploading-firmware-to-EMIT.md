@@ -74,7 +74,13 @@ RedLED.value(0)
 **Hint: To make our code easier to read, we'll include lots of comments. In Python & MicroPython, a comment is identified by a leading '#' symbol. Anything after the first # will be ignored by the MicroPython interpreter.**
 
 
-***main.py***
+OK, 
+
+
+
+
+
+Our complete ***main.py*** setup code (with comments added) should look like this:
 
 ````python
 # this is the main program loop
@@ -96,7 +102,9 @@ while True:
 
 ## Uploading our first code to EMIT
 
-OK, so in Thonny, in the main editing window, currently called "untitled" copy and paste the ***boot.py*** code from below. We'll walk through and explain each line of code shortly, but for now let's just focus on getting that LED flashing! 
+OK, so now we're ready to upload the code we've just written to EMIT using the Thonny IDE and get that LED flashing! 
+
+Open Thonny and in the main editing window, called "untitled" by default, copy and paste the ***boot.py*** code from below. 
 
 ***boot.py***
 
