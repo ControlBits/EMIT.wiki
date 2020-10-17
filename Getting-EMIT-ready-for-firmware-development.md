@@ -113,7 +113,7 @@ The last thing to share before we get started, is the official MicroPython docum
 
 So, finally we going to write some (very simple) test code to check that our IDE and EMIT is all set up and ready to go. In this first example, we're simply going to make the Red LED on EMIT flash and print the code "LED ON" and "LED OFF" to the shell in the Thonny IDE.
 
-OK, so in Thonny, in the main editing window, currently called "<untitled>" copy and paste the ***boot.py*** code from below. We'll walk through and explain each line of code shortly, but for now let's just focus on getting that LED flashing! 
+OK, so in Thonny, in the main editing window, currently called "untitled" copy and paste the ***boot.py*** code from below. We'll walk through and explain each line of code shortly, but for now let's just focus on getting that LED flashing! 
 
 ***boot.py***
 
@@ -126,7 +126,7 @@ RedLED = machine.Pin(16, machine.Pin.OUT)
 RedLED.value(0)
 ````
 
-You shoul have something like this:
+You should have something like this:
 
 ![EMIT example 1 boot.py unsaved](https://controlbits.com/images/tutorials/boot-unsaved.png)
 
@@ -144,7 +144,7 @@ Enter the file name, in this case 'boot.py' and click OK. A 'Saving' dialog box 
 
 **HINT: sometimes your ESP32 might not be ready to receive your code and the progress box just sits there ... if that is the case, simply reboot the ESP32-DEVKITv1 module by pressing the tiny 'EN' button next to the USB connector."
 
-OK, that's ***boot.py*** uploaded, now repeat exactly the same steps for ***main.py*** ...
+OK, that's ***boot.py*** uploaded, now repeat exactly the same steps for ***main.py*** ... so create a new file by clicking the 'new file' button (white page icon in the top, left-hand corner), and copy and past the main.py code below. 
 
 ***main.py***
 
@@ -162,3 +162,15 @@ while True:
   RedLED.value(0)   # turn RedLED OFF
   print("LED OFF")
 ````
+
+Here's the process again for ***main.py*** ...
+
+![EMIT example 1 main.py unsaved](https://controlbits.com/images/tutorials/main-unsaved.png)
+
+Click the save button (the diskette icon) and you should be asked where you would like to save your code. 
+
+![EMIT example 1 main.py where to save](https://controlbits.com/images/tutorials/main-where-to-save.png)
+
+Click the "MicroPython Device" button and a new "Save to MicroPython device" dialog box will open.
+
+![EMIT example 1 main.py enter file name](https://controlbits.com/images/tutorials/main-file-name.png)
