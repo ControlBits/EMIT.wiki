@@ -142,9 +142,9 @@ Enter the file name, in this case 'boot.py' and click OK. A 'Saving' dialog box 
 
 ![EMIT example 1 boot.py saving dialog](https://controlbits.com/images/tutorials/boot-saving.png)
 
-**HINT: sometimes your ESP32 might not be ready to receive your code and the progress box just sits there ... if that is the case, simply reboot the ESP32-DEVKITv1 module by pressing the tiny 'EN' button next to the USB connector."
+**HINT: sometimes your ESP32 might not be ready to receive your code and the progress box just sits there ... if that is the case, simply reboot the ESP32-DEVKITv1 module by pressing the tiny 'EN' button next to the USB connector.**
 
-OK, that's ***boot.py*** uploaded, now repeat exactly the same steps for ***main.py*** ... so create a new file by clicking the 'new file' button (white page icon in the top, left-hand corner), and copy and past the main.py code below. 
+OK, that's ***boot.py*** uploaded, now repeat exactly the same steps for ***main.py*** ... so create a new file by clicking the 'new file' button (white page icon in the top, left-hand corner) and copy and past the main.py code below. 
 
 ***main.py***
 
@@ -172,5 +172,15 @@ Click the save button (the diskette icon) and you should be asked where you woul
 ![EMIT example 1 main.py where to save](https://controlbits.com/images/tutorials/main-where-to-save.png)
 
 Click the "MicroPython Device" button and a new "Save to MicroPython device" dialog box will open.
+
+![EMIT example 1 main.py enter file name](https://controlbits.com/images/tutorials/main-file-name.png)
+
+Enter the file name, in this case 'main.py' and click OK. 
+
+**We're now ready to run our code for the first time!**
+
+To do this, we need to reboot our ESP32 so that is will run through boot.py and main.py in the right sequence. To do this, simply press the tiny 'EN' button next to the USB connector.
+
+Alternatively, if you prefer, you can do a soft-reboot through the IDE by ...
 
 ![EMIT example 1 main.py enter file name](https://controlbits.com/images/tutorials/main-file-name.png)
