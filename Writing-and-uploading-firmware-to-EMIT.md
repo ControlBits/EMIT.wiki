@@ -192,12 +192,14 @@ Enter the file name, in this case 'main.py' and click OK.
 
 **We're now ready to run our code for the first time!**
 
-To do this, we need to reboot our ESP32 so that is will run through boot.py and main.py in the right sequence. To do this, simply press the tiny 'EN' button next to the USB connector.
+To do this, we need to reboot our ESP32 so that it will run through boot.py and main.py in the right sequence. To do this, simply press the tiny 'EN' button next to the USB connector.
 
 Alternatively, if you prefer, you can do a soft-reboot through the IDE by ...
 
 ![EMIT Thonny soft reboot](https://controlbits.com/images/tutorials/thonny-soft-reboot.png)
 
-The Red LED on your EMIT development board should now be flashing and the words "LED ON" and "LED OFF" appearing in the shell window as shown below ... congratulations you're now ready to develop firmware for EMIT!
+All being well .. the Red LED on your EMIT development board should now be flashing and the words "LED ON" and "LED OFF" appearing in the shell window as shown below.
  
 ![EMIT example 1 running](https://controlbits.com/images/tutorials/example1-working.png)
+
+**Congratulations!** you're now ready to move on to: [Measuring Temperature & Humidity]
