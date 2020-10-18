@@ -29,3 +29,9 @@ Using a robust MQTT monitoring solution really helps to iron out those IoT commu
 Our ‘Super Simple MQTT Monitor’ is written in python and uses a background timer thread to monitor the time interval between MQTT messages. If it exceeds a pre-determined period (indicating 1 or more missed messages) it triggers an alarm. We even added Pushover notifications, so you can even get a message on your phone if it goes down. 
 
 You can find the Super Simple MQTT Monitor in our GitHub repository at: [https://github.com/ControlBits/EMIT/blob/master/dev-stuff/ss-monitor.py](https://github.com/ControlBits/EMIT/blob/master/dev-stuff/ss-monitor.py)
+
+# MicroPython document library
+
+The official MicroPython document library, is an invaluable reference for anyone developing EMIT's firmware:
+- General MicroPython information can be found at: [https://docs.micropython.org/en/latest/index.html](https://docs.micropython.org/en/latest/index.html)
+- ESP32 Specific information can be found at: [https://docs.micropython.org/en/latest/esp32/quickref.html](https://docs.micropython.org/en/latest/esp32/quickref.html)
