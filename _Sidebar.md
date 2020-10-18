@@ -1,6 +1,6 @@
-# [Welcome to the EMIT developer Wiki!](https://github.com/ControlBits/EMIT/wiki)
-##  [A Guided Tour Of EMIT's Features](https://github.com/ControlBits/EMIT/wiki/A-Guided-Tour-Of-EMIT's-Features)
-##  [EMIT Firmware Development Guide](https://github.com/ControlBits/EMIT/wiki/EMIT-Firmware-Development-Guide)
+## [Welcome to the EMIT developer Wiki!](https://github.com/ControlBits/EMIT/wiki)
+## [A Guided Tour Of EMIT's Features](https://github.com/ControlBits/EMIT/wiki/A-Guided-Tour-Of-EMIT's-Features)
+## [EMIT Firmware Development Guide](https://github.com/ControlBits/EMIT/wiki/EMIT-Firmware-Development-Guide)
 1. [Getting EMIT ready for firmware development](https://github.com/ControlBits/EMIT/wiki/Getting-EMIT-ready-for-firmware-development)
 2. [Writing and uploading firmware to EMIT](https://github.com/ControlBits/EMIT/wiki/Writing-and-uploading-firmware-to-EMIT)
 3. Measuring Temperature & Humidity
