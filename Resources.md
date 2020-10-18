@@ -32,6 +32,6 @@ You can find the Super Simple MQTT Monitor in our GitHub repository at: [https:/
 
 # MicroPython document library
 
-The official MicroPython document library, is an invaluable reference for anyone developing EMIT's firmware:
+Finally, don't forget about the official MicroPython document library, this is an invaluable reference for anyone developing firmware for the EMIT or any MicroPython project:
 - General MicroPython information can be found at: [https://docs.micropython.org/en/latest/index.html](https://docs.micropython.org/en/latest/index.html)
 - ESP32 Specific information can be found at: [https://docs.micropython.org/en/latest/esp32/quickref.html](https://docs.micropython.org/en/latest/esp32/quickref.html)
