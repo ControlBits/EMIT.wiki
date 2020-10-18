@@ -30,7 +30,7 @@ Our ‘Super Simple MQTT Monitor’ is written in python and uses a background t
 
 You can find the Super Simple MQTT Monitor in our GitHub repository at: [https://github.com/ControlBits/EMIT/blob/master/dev-stuff/ss-monitor.py](https://github.com/ControlBits/EMIT/blob/master/dev-stuff/ss-monitor.py)
 
-# MicroPython document library
+# MicroPython Document Library
 
 Finally, don't forget about the official MicroPython document library, this is an invaluable reference for anyone developing firmware for the EMIT or any MicroPython project:
 - General MicroPython information can be found at: [https://docs.micropython.org/en/latest/index.html](https://docs.micropython.org/en/latest/index.html)
