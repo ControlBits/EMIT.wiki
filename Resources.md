@@ -15,7 +15,7 @@ MQTTHQ.com supports both TCP and Websocket connections and is completely free to
 
 EMIT Live is a fully featured, real-time Environmental Monitoring dashboard for the EMIT project.
 
-We’ve already done the coding and integration to [MQTTHQ.com](https://mqtthq.com) (the projects free public MQTT broker) so that anyone using or developing with EMIT can immediately test and use their hardware without having write any test or application code. 
+We’ve already done the coding and integration to [MQTTHQ.com](https://mqtthq.com) (the projects free public MQTT broker) so that anyone using or developing with EMIT can immediately test and use their hardware without having to write any test or application code. 
 
 ![EMIT LIVE Environmental Monitoring Dashboard](https://controlbits.com/images/controlbits-emit-live-dashboard.png)
 
