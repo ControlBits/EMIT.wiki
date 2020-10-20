@@ -4,7 +4,7 @@
 [1. Getting EMIT ready for firmware development](https://github.com/ControlBits/EMIT/wiki/1.-Getting-EMIT-ready-for-firmware-development)<br>
 [2. Writing and uploading firmware to EMIT](https://github.com/ControlBits/EMIT/wiki/2.-Writing-and-uploading-firmware-to-EMIT)<br>
 [3. Measuring temperature & humidity with the AM2302](https://github.com/ControlBits/EMIT/wiki/3.-Measuring-Temperature-&-Humidity-with-the-AM2302)<br>
-4. Transmitting data over MQTT<br>
+[4. Transmitting data over MQTT](https://github.com/ControlBits/EMIT/wiki/4.-Transmitting-data-over-MQTT)<br>
 5. Using the relay for control<br>
 6. Logging data to the microSD card<br>
 7. Adding a web server<br>
