@@ -14,10 +14,12 @@ All of the code examples are available here on our GitHub repository.
 1. [Getting EMIT ready for firmware development](https://github.com/ControlBits/EMIT/wiki/1.-Getting-EMIT-ready-for-firmware-development)
 2. [Writing and uploading firmware to EMIT](https://github.com/ControlBits/EMIT/wiki/2.-Writing-and-uploading-firmware-to-EMIT)
 3. [Measuring Temperature & Humidity](https://github.com/ControlBits/EMIT/wiki/3.-Measuring-Temperature-&-Humidity-with-the-AM2302)
-4. [Transmitting data over MQTT](https://github.com/ControlBits/EMIT/wiki/4.-Transmitting-data-over-MQTT)
-5. Using the relay for control
-6. Logging data to the microSD card
-7. Adding a web server
-8. Exploring EMIT's expansion connector
+4. [Connecting EMIT to the internet]()
+5. [Getting an accurate Timestamp using NTP]()
+6. [Transmitting data over MQTT]()
+7. Using the relay for control
+8. Logging data to the microSD card
+9. Adding a web server
+10. Exploring EMIT's expansion connector
 
 **This guide is currently under active development ... to receive notification of additions and updates to this guide please [subscribe for updates.](https://controlbits.com/#subscribe)**
