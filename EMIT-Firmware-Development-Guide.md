@@ -6,7 +6,7 @@ The plan is to get you up and running quickly. Once you've completed sections 1 
 
 Parts 7 to 10 are written as individual 'bolt-on' sections to help you add additional functionality such as logging data to the micro SD card, or using EMITs on-board relay to switch ON/OFF a local heater, fan or perhaps trigger an audible alarm.
 
-EMIT supports both micropython and C++. Initially this guide covers a micropython implementation but will shortly be upgraded to cover a C++ implementation using the Arduino IDE.
+EMIT supports both micropython and C++. Initially this guide covers a MicroPython implementation but will shortly be upgraded to cover a C++ implementation using the Arduino IDE.
 
 All of the code examples are available here on our GitHub repository.
 
