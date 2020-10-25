@@ -8,7 +8,7 @@
 [5. Adding an accurate Timestamp with NTP](https://github.com/ControlBits/EMIT/wiki/5.-Adding-an-accurate-Timestamp-with-NTP)<br>
 [6. Transmitting data over MQTT](https://github.com/ControlBits/EMIT/wiki/6.-Transmitting-data-over-MQTT)<br>
 [7. Using the relay for control](https://github.com/ControlBits/EMIT/wiki/7.-Using-the-relay-for-control)<br>
-8. Logging data to the microSD card<br>
+[8. Logging data to the microSD card](https://github.com/ControlBits/EMIT/wiki/8.-Logging-data-to-the-microSD-card)<br>
 9. Adding a web server<br>
 10. Exploring EMIT's expansion connector<br>
 
