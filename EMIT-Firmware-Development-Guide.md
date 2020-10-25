@@ -17,7 +17,7 @@ All of the code examples are available here on our GitHub repository.
 4. [Connecting EMIT to the Internet](https://github.com/ControlBits/EMIT/wiki/4.-Connecting-EMIT-to-the-Internet)
 5. [Adding an accurate Timestamp using NTP](https://github.com/ControlBits/EMIT/wiki/5.-Adding-an-accurate-Timestamp-with-NTP)
 6. [Transmitting data over MQTT](https://github.com/ControlBits/EMIT/wiki/6.-Transmitting-data-over-MQTT)
-7. Using the relay for control
+7. [Using the relay for control](https://github.com/ControlBits/EMIT/wiki/7.-Using-the-relay-for-control)
 8. Logging data to the microSD card
 9. Adding a web server
 10. Exploring EMIT's expansion connector
