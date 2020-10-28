@@ -86,7 +86,7 @@ The GPIO Interface pins can be configured to provide any combination of:
 - 1x Serial UART
 
 The full expansion connector layout is shown in the table below:
-![EMIT expansion connector layout](https://controlbits.com/images/emit-expansion-port-pinout.jpg)
+![EMIT expansion connector layout](https://controlbits.com/images/tutorials/emit-expansion-port-pinout.jpg)
 
 
 ### Optional Enclosure
