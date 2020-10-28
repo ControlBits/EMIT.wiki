@@ -80,7 +80,7 @@ To enable further expansion, the EMIT development board includes a GPIO Expansio
 The GPIO Expansion Connector has 8x GPIO pins plus 1x 3V3 power supply and 2x GND pins. The VIN supply is also available on the connector.
 
 The GPIO Interface pins can be configured to provide any combination of:
-- 8x digital inputs/outputs
+- 6x digital inputs/outputs
 - 4x analogue inputs (12-bit resolution)
 - 1x I2C serial port
 - 1x Serial UART
