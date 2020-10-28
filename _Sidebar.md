@@ -10,6 +10,6 @@
 [7. Using the relay for control](https://github.com/ControlBits/EMIT/wiki/7.-Using-the-relay-for-control)<br>
 [8. Logging data to the microSD card](https://github.com/ControlBits/EMIT/wiki/8.-Logging-data-to-the-microSD-card)<br>
 9. Adding a web server<br>
-10. Exploring EMIT's expansion connector<br>
+[10. Exploring EMIT's expansion connector](https://github.com/ControlBits/EMIT/wiki/10.-Exploring-EMIT's-GPIO-Expansion-Connector)<br>
 
 ## [Useful Resources](https://github.com/ControlBits/EMIT/wiki/Resources)
