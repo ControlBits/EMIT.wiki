@@ -1,6 +1,6 @@
 ## [Welcome to the EMIT developer Wiki!](https://github.com/ControlBits/EMIT/wiki)
 ## [A Guided Tour Of EMIT's Features](https://github.com/ControlBits/EMIT/wiki/A-Guided-Tour-Of-EMIT's-Features)
-## [EMIT Firmware Development Guide](https://github.com/ControlBits/EMIT/wiki/EMIT-Firmware-Development-Guide)
+## [EMIT Firmware Development Guide (MicroPython)](https://github.com/ControlBits/EMIT/wiki/EMIT-Firmware-Development-Guide-(MicroPython))
 [1. Getting EMIT ready for firmware development](https://github.com/ControlBits/EMIT/wiki/1.-Getting-EMIT-ready-for-firmware-development)<br>
 [2. Writing and uploading firmware to EMIT](https://github.com/ControlBits/EMIT/wiki/2.-Writing-and-uploading-firmware-to-EMIT)<br>
 [3. Measuring temperature & humidity with the AM2302](https://github.com/ControlBits/EMIT/wiki/3.-Measuring-Temperature-&-Humidity-with-the-AM2302)<br>
