@@ -1,4 +1,4 @@
-**Hello ... Welcome to the EMIT developer Wiki!**
+**Hello ... Welcome to the EMIT Developer Wiki!**
 
 This is the main Wiki page for the EMIT (Environment Monitoring Internet of Things) Development Kit project.
 
@@ -8,7 +8,7 @@ This includes a full set of step-by-step Tutorials which will cover everything f
 
 We suggest you start with the ["Guided Tour of EMIT's Features"](https://github.com/ControlBits/EMIT/wiki/A-Guided-Tour-Of-EMIT's-Features).
 
-The ["EMIT Firmware Development Guide"](https://github.com/ControlBits/EMIT/wiki/EMIT-Firmware-Development-Guide) is already available for MicroPython. We'll be adding a similar guide to developing firmware in C++ on the Arduino IDE very shortly.
+The **EMIT Firmware Development Guide** is now available for [MicroPython](https://github.com/ControlBits/EMIT/wiki/EMIT-Firmware-Development-Guide) and [Arduino/C++](https://github.com/ControlBits/EMIT/wiki/EMIT-Firmware-Development-Guide-(Arduino)). 
 
 We have also listed some useful [Resources](https://github.com/ControlBits/EMIT/wiki/Resources) which we have created for the EMIT project.
 
