@@ -8,7 +8,7 @@ This includes a full set of step-by-step Tutorials which will cover everything f
 
 We suggest you start with the ["Guided Tour of EMIT's Features"](https://github.com/ControlBits/EMIT/wiki/A-Guided-Tour-Of-EMIT's-Features).
 
-The **EMIT Firmware Development Guide** is now available for [MicroPython](https://github.com/ControlBits/EMIT/wiki/EMIT-Firmware-Development-Guide) and [Arduino/C++](https://github.com/ControlBits/EMIT/wiki/EMIT-Firmware-Development-Guide-(Arduino)). 
+The **EMIT Firmware Development Guide** is now available for [MicroPython](https://github.com/ControlBits/EMIT/wiki/EMIT-Firmware-Development-Guide-(MicroPython)) and [Arduino/C++](https://github.com/ControlBits/EMIT/wiki/EMIT-Firmware-Development-Guide-(Arduino)). 
 
 We have also listed some useful [Resources](https://github.com/ControlBits/EMIT/wiki/Resources) which we have created for the EMIT project.
 
