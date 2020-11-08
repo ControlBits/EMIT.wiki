@@ -1,4 +1,4 @@
-## [Welcome to the EMIT developer Wiki!](https://github.com/ControlBits/EMIT/wiki)
+## [Welcome to the EMIT Developer Wiki!](https://github.com/ControlBits/EMIT/wiki)
 ## [A Guided Tour Of EMIT's Features](https://github.com/ControlBits/EMIT/wiki/A-Guided-Tour-Of-EMIT's-Features)
 ## [EMIT Firmware Development Guide (MicroPython)](https://github.com/ControlBits/EMIT/wiki/EMIT-Firmware-Development-Guide-(MicroPython))
 [1. Getting EMIT ready for firmware development](https://github.com/ControlBits/EMIT/wiki/1.-Getting-EMIT-ready-for-firmware-development)<br>
