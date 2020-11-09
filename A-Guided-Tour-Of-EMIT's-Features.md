@@ -46,7 +46,7 @@ The sensor can be read by the ESP32 at a maximum frequency of 0.5 Hz (once every
 
 
 
-### MicroSD Card Socket
+### microSD Card Socket
 The EMIT development board, includes a microSD card socket to provide a means of local data storage. The microSD Card socket is connected to the ESP32s SPI port on ‘Slot 2’ (i.e. SCK = GPIO18, CS = GPIO5, MISO = GPIO19 & MOSI = GPIO23). There is also a hardware ‘Card Detect’ feature available on the GPIO4 pin.
 
 The standard micropython distribution for the ESP32 includes an ‘sdcard’ library that works in conjunction with the ‘machine’ and ‘os’ libraries to handle SPI port configuration, microSD card setup and mounting onto the OS. Configuring and using the microSD card on EMIT will be covered in detail in its own tutorial.
@@ -54,7 +54,7 @@ The standard micropython distribution for the ESP32 includes an ‘sdcard’ lib
 The microSD card can is useful for storing temperature and humidity measurements in applications such as temperature and/or humidity data logging, to buffer data while awaiting transmission via MQTT or to store settings.
 
 
-### 5 Amp SPDT Relay & FET Relay Driver
+### 5 Amp Relay & FET Relay Driver
 To provide a means of feedback and control, EMIT also includes a 5 Amp, Single-Pole, Single-Throw (SPST) also known as a ‘Normally Open’ (NO) relay.
 
 **IMPORTANT SAFETY NOTICE: EMIT has been designed for a maximum working voltage of 12 Volts. DO NOT directly connect any voltage higher than 12 volts to the relay or any part of the EMIT board.**
@@ -94,7 +94,7 @@ The EMIT development board has been designed to fit a wall-mounted, vented enclo
 
 
 ### Development Support
-The EMIT IoT development board is fully supported by step-by-step tutorials for programming EMIT with micropython.
+The EMIT IoT development board is fully supported by step-by-step tutorials for programming EMIT with MicroPython and Arduino/C++
 
 All code examples will be available on the ControlBits GitHub repro at: https://github.com/ControlBits/EMIT
 
