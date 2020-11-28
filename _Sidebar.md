@@ -23,4 +23,5 @@
 [8. Logging data to the microSD card](https://github.com/ControlBits/EMIT/wiki/8.-Logging-data-to-the-microSD-card-(Arduino))<br>
 [9. Adding a web server to EMIT](https://github.com/ControlBits/EMIT/wiki/9.-Adding-a-web-server-to-EMIT-(Arduino))<br>
 [10. Exploring EMIT's expansion connector](https://github.com/ControlBits/EMIT/wiki/10.-Exploring-EMIT's-GPIO-Expansion-Connector-(Arduino))<br>
+## [EMIT Case Modification application note](https://github.com/ControlBits/EMIT/wiki/EMIT-Case-Modification)
 ## [Useful Resources](https://github.com/ControlBits/EMIT/wiki/Resources)
